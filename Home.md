@@ -5,3 +5,5 @@ This wiki page isnt completed yet. This mod adds beautiful creatures, new blocks
 ## LINKS
 
 [**TURTERR**](https://github.com/Vicale200/eco_mobs/wiki/Turterr)
+
+[**JORVANN**](https://github.com/Vicale200/eco_mobs/wiki/Jorvann)
