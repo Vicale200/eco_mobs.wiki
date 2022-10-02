@@ -6,5 +6,5 @@ This mob is similar to a snake and they live in jormungandr ruins. Once this mob
        
 ## STATS
 
-**HEALTH: ** 150pts.
-**DAMAGE: ** 25pts.
+**HEALTH: ** 150pts.          
+**DAMAGE: ** 25pts.      
